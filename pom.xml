@@ -9,7 +9,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.github.trongluan99</groupId>
   <artifactId>NKH-NextGen</artifactId>
-  <version>1.0.4</version>
+  <version>1.0.7</version>
   <packaging>aar</packaging>
   <dependencies>
     <dependency>
@@ -63,7 +63,7 @@
     <dependency>
       <groupId>com.google.android.libraries.ads.mobile.sdk</groupId>
       <artifactId>ads-mobile-sdk</artifactId>
-      <version>1.6.0</version>
+      <version>1.7.0</version>
       <scope>compile</scope>
     </dependency>
     <dependency>
